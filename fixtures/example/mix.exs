@@ -21,7 +21,7 @@ defmodule Example.MixProject do
   # Run "mix help deps" to learn about dependencies.
   defp deps do
     [
-      {:bandit, github: "mtrudel/bandit", ref: "1.4.2"},
+      {:bandit, github: "mtrudel/bandit", ref: "1.4.2", override: true},
       {:brod, "~> 3.16"},
       {:deps_nix, path: "../..", only: [:dev]},
       {:eventstore, "~> 1.4"},
@@ -32,6 +32,7 @@ defmodule Example.MixProject do
       {:ex_keccak, "~> 0.7.6"},
       {:explorer, "~> 0.10.1"},
       {:fun_with_flags, "~> 1.12.0"},
+      {:ex_heroicons, "~> 3.1.0"},
       {:heroicons,
        github: "tailwindlabs/heroicons",
        tag: "v2.1.1",
